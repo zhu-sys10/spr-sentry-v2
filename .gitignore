@@ -1,0 +1,8 @@
+/.lingma/
+/MDK-ARM/*.uvguix.*
+/MDK-ARM/.vscode/*.log*
+/MDK-ARM/JLinkLog.txt
+/MDK-ARM/*.lst
+/MDK-ARM/tempCodeRunnerFile.python
+/MDK-ARM/standard/*
+!/MDK-ARM/standard/pid_monitor.jscope
